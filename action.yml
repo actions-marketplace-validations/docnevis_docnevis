@@ -51,7 +51,7 @@ runs:
 
     - name: Check out the docs repository
       if: inputs.docs-repository != ''
-      uses: actions/checkout@v7
+      uses: actions/checkout@v7.0.1
       with:
         repository: ${{ inputs.docs-repository }}
         ref: ${{ inputs.docs-ref }}
